@@ -1,0 +1,45 @@
+{
+    "status": "completed",
+    "paths": {
+        "transcript": "E:\\new\\Trends\\data\\processed\\job_20251119_084420_463e9d\\analysis\\transcript.txt",
+        "summary": "E:\\new\\Trends\\data\\processed\\job_20251119_084420_463e9d\\analysis\\summary.txt",
+        "video": "E:\\new\\Trends\\data\\processed\\video\\original.mp4",
+        "audio": "E:\\new\\Trends\\data\\processed\\audio\\audio.wav",
+        "frames_folder": "E:\\new\\Trends\\data\\processed\\frames"
+    },
+    "text": {
+        "transcript": "Introducing iPhone 17 Pro. To redefine Pro, we had to start again with solid aluminium. That's extruded, heated, forged, precision machined in finer and finer passes. Then analysed for colour and durability. To create our first aluminium-unibody. A light, firmly efficient and rigid enclosure. For the biggest battery with the longest battery life in any iPhone. The full width camera plateau elegantly integrates the antenna. And in cases, a groundbreaking new Pro camera system. Built for Apple Intelligence, this is the most powerful chip ever made for any iPhone. But power generates heat. So we designed a new cooling system. This cycles the ionised water between liquid and gas. Within a vapor chamber, laser-welded to the chassis. That rapidly dissipates heat throughout the unibody. Ceramic shield now protects the back as well as the front. And the display is now three times more scratch resistant. The iPhone 17 Pro is the most cinematic camera we've ever made. The advanced camera system records pro-res raw. A 56% larger telephoto sensor captures sharper imagery in all light conditions. With an 8x optical quality zoom to get even closer to the action. And our brightest display plays it all back in chrome ocean up to 120 hertz. For stills all three lenses are now 48 megapixels. And the new telephoto provides classic framing, report, richer and action photography. iPhone 17 Pro lets you create setups that would be impossible with conventional cameras. And this is the first phone to offer Genlock precisely synchronising multiple cameras and creating Hollywood level effects. The 18 megapixel front camera records you and everyone around you. While centre stage expands to include the whole team. Our fastest chip our longest battery life and our most cinematic camera. The ultimate pro iPhone 17 Pro.",
+        "summary": "The iPhone 17 Pro is the most cinematic camera we've ever made. The advanced camera system records pro-res raw. A 56% larger telephoto sensor captures sharper imagery in all light conditions. With an 8x optical quality zoom to get even closer to the action. The 18 megapixel front camera records you and everyone around you. While centre stage expands to include the whole team. Our fastest chip our longest battery life.",
+        "keywords": [
+            "photography iphone 17",
+            "pro iphone 17",
+            "iphone 17 pro",
+            "camera built apple",
+            "photography iphone"
+        ],
+        "topics": [
+            "The iPhone 17 Pro is the most cinematic camera we've ever made",
+            "And in cases, a groundbreaking new Pro camera system",
+            "Our fastest chip our longest battery life and our most cinematic camera",
+            "The ultimate pro iPhone 17 Pro",
+            "And this is the first phone to offer Genlock precisely synchronising multiple cameras and creating Hollywood level effects"
+        ],
+        "sentiment": {
+            "polarity": 0.5711478833666334,
+            "sentiment": "positive"
+        }
+    },
+    "visual": {
+        "stats": {
+            "frame_count": 0,
+            "avg_brightness": 0,
+            "avg_sharpness": 0,
+            "motion_intensity": 0
+        },
+        "detected_objects": [],
+        "detected_text": []
+    },
+    "audio": {
+        "path": "E:\\new\\Trends\\data\\processed\\audio\\audio.wav"
+    }
+}
