@@ -2,6 +2,11 @@
 
 import os
 from ultralytics import YOLO
+import ultralytics
+ultralytics.utils.settings['verbose'] = False
+
+model = YOLO("yolo11n.pt", verbose=False)
+
 
 # Load YOLO model once (CPU mode)
 model = YOLO("yolo11n.pt")
@@ -23,11 +28,11 @@ def detect_objects_in_frame(frame_path: str):
     return list(set(detections))  # unique labels only
 
 
-def detect_objects_yolo_cpu(frames_folder: str):
+def detect_objects_yolo_cpu_raw(frames_folder: str):
     """
-    Loop through all frames in a folder, return:
+    ORIGINAL VERSION (FRAME-BY-FRAME RESULTS)
     [
-        { "frame": "frame_0001.jpg", "objects": ["person", "car"] },
+        { "frame": "001.jpg", "objects": ["person", "car"] },
         ...
     ]
     """
@@ -39,6 +44,9 @@ def detect_objects_yolo_cpu(frames_folder: str):
     for frame in sorted(os.listdir(frames_folder)):
         fpath = os.path.join(frames_folder, frame)
 
+        if not frame.lower().endswith((".jpg", ".png", ".jpeg")):
+            continue
+
         try:
             objects = detect_objects_in_frame(fpath)
             results.append({
@@ -49,3 +57,20 @@ def detect_objects_yolo_cpu(frames_folder: str):
             continue
 
     return results
+
+
+def detect_objects_yolo_cpu(frames_folder: str):
+    """
+    SERVICE.PY COMPATIBLE VERSION
+    ➜ Return only unique objects across all frames:
+        ["person", "car", "phone"]
+    """
+    raw = detect_objects_yolo_cpu_raw(frames_folder)
+
+    unique_objects = set()
+
+    for item in raw:
+        for obj in item["objects"]:
+            unique_objects.add(obj)
+
+    return list(unique_objects)
